@@ -6,6 +6,7 @@ User-stories + transformare in backlog
 * "Cand merg la munte si nu am semnal la internet vreau ca aplicatia sa functioneze normal" -> facem local caching la date pentru ca aplicatia sa nu fie dependenta de server
 * "Ar fi folositor daca imediat ce adaug un eveniment pe laptop acesta apre instant in telefon" -> sincronizare real-time client-server, fiecare modificare locala este uploadata in server si serverul updateaza fiecare instanta de client
 * "Vreau sa adaug mai multe evenimente sau taskuri intr-o zi" -> folosim o lista de task-uri in loc de o singura instanta de task
+* "Nu vreau sa ma loghez, as vrea sa o pot folosi si fara cont" -> autentificarea este optionala, stocam datele local, nu pe server
 
 Build tool: 
 * flutter
