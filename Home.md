@@ -19,5 +19,8 @@ Refactoring:
 Bug reporting:
 * am folosit GitHub Issues
 
+Teste:
+* folderul de teste
+
 Design patters:
 * Movel-View, model: date; view: widget-urile din flutter
