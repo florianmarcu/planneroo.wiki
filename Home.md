@@ -20,4 +20,4 @@ Bug reporting:
 * am folosit GitHub Issues
 
 Design patters:
-* Movel-View ad-hoc
+* Movel-View, model: date; view: widget-urile din flutter
