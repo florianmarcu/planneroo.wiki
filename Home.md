@@ -13,7 +13,7 @@ Build tool:
 
 Refactoring: 
 * am adaugat structura de date List in Day pentru a avea mai multe task-uri conform unui user story
-* extras app drawer din HomePage intr-un fisier separat
+* am extras app drawer din HomePage intr-un fisier separat
 
 Bug reporting:
 * am folosit GitHub Issues
